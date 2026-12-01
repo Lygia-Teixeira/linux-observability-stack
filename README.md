@@ -167,6 +167,10 @@ Rollout completo (laboratório → expansão → dashboards/alertas → calibra�
 
 Use as mesmas versões de `node_exporter` e Alloy nos satélites.
 
+## Contexto
+
+Versão de referência inspirada em problemas reais de um ambiente de produção que administro, reescrita do zero sem código, dados ou infraestrutura de clientes. Desenvolvida com assistência de IA. Arquitetura, decisões de segurança, testes e validação são de minha autoria.
+
 ## Licença
 
 [MIT](LICENSE) © 2026 Lygia Teixeira
